@@ -5,7 +5,7 @@ go 1.15
 require (
 	github.com/go-playground/validator/v10 v10.2.0
 	github.com/go-redis/redis v6.15.7+incompatible
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/mitchellh/mapstructure v1.2.2
 	github.com/onsi/gomega v1.9.0 // indirect
 	github.com/pkg/errors v0.8.1
